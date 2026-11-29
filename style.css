@@ -18,9 +18,9 @@
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    background-color: rgb(12, 113, 235);
+    background-color: rgb(13, 113, 235);
     padding: 10px;
-    border-radius: 5px;
+    border-radius: 4px;
 
 }
 .button{
@@ -28,7 +28,7 @@
     height: 45px;
     margin: 4px;
     border: 0;
-    border-radius: 15px;
+    border-radius: 16px;
 }
 #display2{
     margin: 10px;
